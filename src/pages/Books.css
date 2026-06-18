@@ -1,0 +1,81 @@
+.page-books {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-xxl);
+}
+
+.books-header {
+    margin-bottom: var(--spacing-xl);
+}
+
+.books-subtitle {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    font-style: italic;
+    margin-top: var(--spacing-xs);
+}
+
+.books-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.books-tabs {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.books-tab {
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    border: 1px solid rgba(0,0,0,0.1);
+    background-color: transparent;
+    transition: all 0.2s;
+}
+
+.books-tab:hover {
+    border-color: var(--color-text-primary);
+    color: var(--color-text-primary);
+}
+
+.books-tab.active {
+    background-color: #8b3a2a; /* Brown-red color from image */
+    color: white;
+    border-color: #8b3a2a;
+}
+
+.books-sort {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+}
+
+.books-sort-select {
+    padding: 0.5rem 2rem 0.5rem 1rem;
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    background-color: transparent;
+    font-family: inherit;
+    font-size: 0.875rem;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    background-size: 1em;
+}
+
+.books-sort-select:focus {
+    outline: none;
+    border-color: var(--color-text-primary);
+}
